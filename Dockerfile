@@ -1,6 +1,6 @@
 ARG ALPINE_VERSION=3.23
 
-ARG PROSODY_VERSION=13.0.8
+ARG PROSODY_VERSION=13.0.9
 
 # Fingerprint of the key that signs the Prosody releases (Matthew Wild),
 # see "Prosody version" in the README
